@@ -1,0 +1,2 @@
+Hey i want to commit this file into git. This is my first commit.
+
